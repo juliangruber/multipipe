@@ -1,6 +1,3 @@
-## Security contact information
+## Reporting a vulnerability
 
-To report a security vulnerability, please use the
-[Tidelift security contact](https://tidelift.com/security).
-Tidelift will coordinate the fix and disclosure.
-    
+Please report security issues privately through GitHub's "Report a vulnerability" button on the Security tab of this repository. Please don't open a public issue for a suspected vulnerability.
